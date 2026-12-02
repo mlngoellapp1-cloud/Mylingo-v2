@@ -1,0 +1,82 @@
+{
+  "title": "Driving and Cars",
+  "kicker": "English Vocabulary · A1",
+  "intro": "Learn the most common words for cars, roads and driving. Each word has a short, simple meaning and an example.",
+  "sections": [
+    {
+      "heading": "People",
+      "icon": "🧑‍✈️",
+      "text": "<b>driver</b>: the person who controls the car, truck or bus.<br><b>passenger</b>: a person who travels in a car but does not drive it.<br><b>pedestrian</b>: a person who walks on or near the road.",
+      "examples": [
+        "<b>The driver stops at the red light.</b>",
+        "<b>My sister is a passenger in my car.</b>",
+        "<b>A pedestrian is crossing the road.</b>"
+      ]
+    },
+    {
+      "heading": "Parts of a car",
+      "icon": "🚗",
+      "text": "<b>steering wheel</b>: the round wheel you hold to turn the car.<br><b>horn</b>: the part you press to make a loud sound.<br><b>seat belt</b>: the belt that keeps you safe in the car.<br><b>headlights</b>: the lights at the front of the car for driving at night.<br><b>windshield</b>: the clear glass at the front of the car.<br><b>windshield wipers</b>: the parts that move on the windshield to clean away rain.<br><b>rearview mirror</b>: the mirror at the top of the windshield. You see the cars behind you.<br><b>side mirrors</b>: the mirrors on the sides of the car. You see the cars beside you.<br><b>tires</b>: the round rubber wheels of a car.<br><b>trunk</b>: the storage space at the back of the car (British English: boot).<br><b>back seat</b>: the seat behind the driver.<br><b>license plate</b>: the metal plate with numbers and letters on a car.<br><b>turn signal</b>: the flashing light that shows you will turn left or right.<br><b>hazard lights</b>: the lights that flash when there is danger or an emergency.",
+      "examples": [
+        "<b>Hold the steering wheel with both hands.</b>",
+        "<b>He pressed the horn.</b>",
+        "<b>Always wear your seat belt.</b>",
+        "<b>Turn on your headlights at night.</b>",
+        "<b>The windshield is dirty.</b>",
+        "<b>Turn on the windshield wipers when it rains.</b>"
+      ]
+    },
+    {
+      "heading": "Roads and places",
+      "icon": "🛣️",
+      "text": "<b>road</b>: the place where cars drive.<br><b>lane</b>: one strip of the road with painted lines.<br><b>intersection</b>: the place where two roads meet.<br><b>crosswalk</b>: the place where people walk across the road.<br><b>bridge</b>: a road that goes over a river.<br><b>one-way street</b>: a street where cars go in only one direction.<br><b>toll road</b>: a road where you must pay to drive.<br><b>parking lot</b>: a place where you leave your car.<br><b>gas station</b>: a place where you buy gas (British English: petrol station).<br><b>traffic light</b>: the red, yellow and green light that tells cars to stop or go.<br><b>sign</b>: a picture or words beside the road that tell drivers what to do.<br><b>speed bump</b>: a high part in the road that makes cars slow down.",
+      "examples": [
+        "<b>The road is wet.</b>",
+        "<b>Stay in your lane.</b>",
+        "<b>Turn left at the intersection.</b>",
+        "<b>Stop at the crosswalk.</b>",
+        "<b>We cross the bridge to go to town.</b>",
+        "<b>You can't turn left on a one-way street.</b>"
+      ]
+    },
+    {
+      "heading": "Driving actions",
+      "icon": "🔧",
+      "text": "<b>speed up</b>: to go faster (also: accelerate).<br><b>slow down</b>: to go slower (also: decelerate).<br><b>turn</b>: to go left or right.<br><b>steer</b>: to control the direction of the car with the steering wheel.<br><b>stop</b>: to push the brake until the car does not move.<br><b>park</b>: to leave your car in a parking space.<br><b>back up</b>: to move the car backwards.<br><b>change lanes</b>: to move into another lane.<br><b>pass</b>: to drive in front of a slow car.<br><b>pull over</b>: to stop on the side of the road.<br><b>honk</b>: to press the horn.<br><b>yield</b>: to wait and let other cars go first.",
+      "examples": [
+        "<b>Speed up on the highway.</b>",
+        "<b>Slow down near the school.</b>",
+        "<b>Turn right at the corner.</b>",
+        "<b>Steer to the left.</b>",
+        "<b>Stop at the red light.</b>",
+        "<b>Park in front of the shop.</b>"
+      ]
+    },
+    {
+      "heading": "Rules and problems",
+      "icon": "🚦",
+      "text": "<b>speed limit</b>: the fastest speed you are allowed to drive.<br><b>speeding</b>: driving faster than the law allows.<br><b>ticket</b>: the paper the police give you when you break a driving rule.<br><b>driver's license</b>: the plastic card that says you can drive.<br><b>accident</b>: what happens when a car hits another car or a tree.<br><b>traffic jam</b>: when many cars on the road move very slowly.<br><b>rush hour</b>: the time when many people drive to work or home.<br><b>flat tire</b>: a tire with no air.<br><b>fog</b>: a cloud near the ground. It is hard to see the road.<br><b>destination</b>: the place you are going to.",
+      "examples": [
+        "<b>The speed limit is 50 km/h here.</b>",
+        "<b>Speeding is dangerous.</b>",
+        "<b>He got a ticket for speeding.</b>",
+        "<b>Show me your driver's license.</b>",
+        "<b>There was an accident on the road.</b>",
+        "<b>We were late because of a traffic jam.</b>"
+      ]
+    },
+    {
+      "heading": "Vehicles",
+      "icon": "🚑",
+      "text": "<b>ambulance</b>: the vehicle that takes hurt people to the hospital.<br><b>fire truck</b>: the vehicle that helps stop fires.<br><b>motorcycle</b>: the vehicle with two wheels and a motor.<br><b>vehicle</b>: another word for a car, a van or a truck.",
+      "examples": [
+        "<b>The ambulance is coming.</b>",
+        "<b>The fire truck is red.</b>",
+        "<b>He rides a motorcycle to work.</b>",
+        "<b>Park your vehicle here.</b>"
+      ]
+    }
+  ],
+  "tip": "Learn words in groups: people, parts of a car, roads, actions and problems. Say each example sentence out loud. In British English: petrol station = gas station, boot = trunk.",
+  "buttonText": "Start practice"
+}
